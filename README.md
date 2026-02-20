@@ -1,3 +1,5 @@
+![Wyrd Playground Logo](assets/logo/logo.png)
+
 # 🪄 Wyrd Playground
 
 Welcome to **Wyrd Playground** — a chaos-friendly sandbox where ideas do cartwheels and code learns to moonwalk.
